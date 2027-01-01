@@ -20,6 +20,7 @@ Feel free to contribute :)
 | ![](images/bitcoin.png?raw=true) Bitcoin | BTC | [Whitepaper](https://bitcoin.org/bitcoin.pdf) | https://www.bitcoin.com | SHA-256d  |
 | ![](images/bitshares.png?raw=true) BitShares | BTS | [Whitepaper](http://docs.bitshares.eu/_downloads/bitshares-financial-platform.pdf) | https://bitshares.org | SHA-512 |
 | ![](images/blackcoin.png?raw=true) BlackCoin | BLK | [Whitepaper](http://blackcoin.co/blackcoin-pos-protocol-v2-whitepaper.pdf) | http://blackcoin.co | Scrypt |
+| ![](images/blockzero.png?raw=true) Block Zero | BLOZ | [Docs](https://github.com/Rexemre/blockzero-docs) | https://bloz.org | RandomX |
 | ![](images/byteball.png?raw=true) Byteball | GBYTE | [Whitepaper](https://byteball.org/Byteball.pdf) | https://byteball.org | - |
 | ![](images/bytecoin.png?raw=true) Bytecoin | BCN | [Whitepaper](https://bytecoin.org/cryptonote/) | https://bytecoin.org | CryptoNight |
 | **C** |
